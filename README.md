@@ -1,16 +1,22 @@
-# bookdoc
+# 🩺 BookDoc
 
-A new Flutter project.
+**Onboarding** · **Home screen** · **VCare auth code**
 
-## Getting Started
+See how a Flutter app for doctor appointments starts to take shape. BookDoc currently has onboarding and home screens, plus networking code for VCare authentication.
 
-This project is a starting point for a Flutter application.
+## From onboarding to the API
 
-A few resources to get you started if this is your first Flutter project:
+- Onboarding and home screens so far, with app routing and theming in place
+- Networking core with Dio + Retrofit: auth endpoints (login/register), typed API errors
+- BLoC (flutter_bloc) for state management, get_it for dependency injection
+- Models with freezed and json_serializable
+- easy_localization, flutter_secure_storage, native splash, flutter_screenutil
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
